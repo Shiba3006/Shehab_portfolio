@@ -10,7 +10,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:sizer/sizer.dart';
 
 class MyPortfolio extends StatelessWidget {
-  const MyPortfolio({Key? key}) : super(key: key);
+  const MyPortfolio({super.key});
 
   @override
   Widget build(BuildContext context) {
